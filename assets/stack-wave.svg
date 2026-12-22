@@ -1,0 +1,77 @@
+<svg width="820" height="115" viewBox="0 0 820 115" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Tech Stack">
+  <defs>
+    <style>
+      .lbl { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #c9d1d9; }
+    </style>
+  </defs>
+
+  <g transform="translate(65, 55)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0; 0,8; 0,0" dur="2.4s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" additive="sum" type="scale" values="1; 1.18; 0.92; 1.12; 1" dur="2.4s" repeatCount="indefinite" />
+      <circle r="24" fill="#161b22" stroke="#3776AB" stroke-width="2.5" />
+      <text y="5" text-anchor="middle" font-size="18" fill="#FFD43B">Py</text>
+    </g>
+    <text y="46" text-anchor="middle" class="lbl">Python</text>
+  </g>
+
+  <g transform="translate(170, 55)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,9; 0,0; 0,-10; 0,0" dur="2.4s" begin="0.2s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" additive="sum" type="scale" values="1; 0.92; 1.18; 0.95; 1" dur="2.4s" begin="0.2s" repeatCount="indefinite" />
+      <circle r="24" fill="#161b22" stroke="#58A6FF" stroke-width="2.5" />
+      <text y="5" text-anchor="middle" font-size="15" fill="#58A6FF">LG</text>
+    </g>
+    <text y="46" text-anchor="middle" class="lbl">LangGraph</text>
+  </g>
+
+  <g transform="translate(275, 55)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0; 0,8; 0,0" dur="2.4s" begin="0.4s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" additive="sum" type="scale" values="1; 1.18; 0.92; 1.12; 1" dur="2.4s" begin="0.4s" repeatCount="indefinite" />
+      <circle r="24" fill="#161b22" stroke="#009688" stroke-width="2.5" />
+      <text y="5" text-anchor="middle" font-size="15" fill="#2dd4bf">API</text>
+    </g>
+    <text y="46" text-anchor="middle" class="lbl">FastAPI</text>
+  </g>
+
+  <g transform="translate(380, 55)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,9; 0,0; 0,-10; 0,0" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" additive="sum" type="scale" values="1; 0.92; 1.18; 0.95; 1" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+      <circle r="24" fill="#161b22" stroke="#2496ED" stroke-width="2.5" />
+      <text y="5" text-anchor="middle" font-size="14" fill="#38bdf8">DKR</text>
+    </g>
+    <text y="46" text-anchor="middle" class="lbl">Docker</text>
+  </g>
+
+  <g transform="translate(485, 55)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0; 0,8; 0,0" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" additive="sum" type="scale" values="1; 1.18; 0.92; 1.12; 1" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
+      <circle r="24" fill="#161b22" stroke="#336791" stroke-width="2.5" />
+      <text y="5" text-anchor="middle" font-size="15" fill="#60a5fa">PG</text>
+    </g>
+    <text y="46" text-anchor="middle" class="lbl">Postgres</text>
+  </g>
+
+  <g transform="translate(590, 55)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,9; 0,0; 0,-10; 0,0" dur="2.4s" begin="1.0s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" additive="sum" type="scale" values="1; 0.92; 1.18; 0.95; 1" dur="2.4s" begin="1.0s" repeatCount="indefinite" />
+      <circle r="24" fill="#161b22" stroke="#DC382D" stroke-width="2.5" />
+      <text y="5" text-anchor="middle" font-size="15" fill="#f87171">RD</text>
+    </g>
+    <text y="46" text-anchor="middle" class="lbl">Redis</text>
+  </g>
+
+  <g transform="translate(695, 55)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0; 0,8; 0,0" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" additive="sum" type="scale" values="1; 1.18; 0.92; 1.12; 1" dur="2.4s" begin="1.2s" repeatCount="indefinite" />
+      <circle r="24" fill="#161b22" stroke="#a855f7" stroke-width="2.5" />
+      <text y="5" text-anchor="middle" font-size="14" fill="#c084fc">CI</text>
+    </g>
+    <text y="46" text-anchor="middle" class="lbl">Actions</text>
+  </g>
+</svg>
