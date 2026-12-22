@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Python+%26+Generative+AI+Developer;Building+Stateful+Agentic+AI+with+LangGraph;RAG%2C+Guardrails+%26+Human-in-the-Loop+Systems;Docker+%7C+GitHub+Actions+%7C+MLOps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&lines=Python+%26+Generative+AI+Developer;Building+Stateful+Agentic+AI+with+LangGraph;RAG%2C+Guardrails+%26+Human-in-the-Loop+Systems;Docker+%7C+GitHub+Actions+%7C+MLOps" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ### Connect With Me
 <p align="left">
-  <a href="(https://www.linkedin.com/in/yashasvi-pundir/)" target="blank">
+  <a href="https://www.linkedin.com/in/yashasvi-pundir/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:yashasvipundir5@gmail.com">
@@ -39,17 +39,24 @@
 
 ### Tech Stack
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,postgres,sqlite,redis,docker,githubactions,aws,git,github,linux,vscode" />
-  </a>
+  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="48" height="48" alt="Python" />
+  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="48" height="48" alt="Docker" />
+  <img src="https://techstack-generator.vercel.app/aws-icon.svg" width="48" height="48" alt="AWS" />
+  <img src="https://techstack-generator.vercel.app/github-icon.svg" width="48" height="48" alt="GitHub" />
+  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="48" height="48" alt="JavaScript" />
+  <img src="https://techstack-generator.vercel.app/nginx-icon.svg" width="48" height="48" alt="Nginx" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,postgres,sqlite,redis,githubactions,git,linux,vscode" alt="Additional Tools" />
 </p>
 
 ---
 
 ### GitHub Analytics
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yashasvi-pundir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashasvi-pundir&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yashasvi-pundir&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashasvi-pundir&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
